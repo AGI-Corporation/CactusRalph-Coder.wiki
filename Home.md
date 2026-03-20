@@ -5,7 +5,7 @@ Welcome to the CactusRalph-Coder wiki!
 
 ***
 
-# CactusRalph-Coder
+# Cactus Ralph Coder
 
 Welcome to the **CactusRalph-Coder** wiki – the home of a relentlessly resilient coding agent, designed to thrive in harsh environments where most developer tools wither. [github](https://github.com/AGI-Corporation/CactusRalph-Coder/wiki)
 
