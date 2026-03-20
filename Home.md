@@ -1,7 +1,7 @@
 
 ![Cactus Ralph Coder](https://github.com/user-attachments/assets/a3e95256-ab9f-4de6-943a-9ca9a5653661)
 Welcome to the CactusRalph-Coder wiki!
-Here is a first-pass, vivid and detailed wiki home page for **CactusRalph-Coder** that you can paste into `Home` on GitHub. You can then split sections into separate pages as the project grows. [github](https://github.com/AGI-Corporation/CactusRalph-Coder/wiki)
+ [github](https://github.com/AGI-Corporation/CactusRalph-Coder/wiki)
 
 ***
 
